@@ -1,0 +1,54 @@
+{
+  "titre": "Quiz sur le Tchad et Python",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Quelle est la capitale du Tchad ?",
+      "options": ["N'Djamena", "Moundou", "Sarh", "Abéché"],
+      "reponse_correcte": 0
+    },
+    {
+      "id": 2,
+      "question": "Quelle est la monnaie officielle du Tchad ?",
+      "options": ["Franc CFA BEAC", "Dollar", "Euro", "Livre"],
+      "reponse_correcte": 0
+    },
+    {
+      "id": 3,
+      "question": "Quelle langue est largement parlée au Tchad en plus du français ?",
+      "options": ["Swahili", "Arabe", "Lingala", "Haoussa"],
+      "reponse_correcte": 1
+    },
+    {
+      "id": 4,
+      "question": "Quel fleuve important traverse le sud-est du Tchad ?",
+      "options": ["Niger", "Chari", "Logone", "Sénégal"],
+      "reponse_correcte": 1
+    },
+    {
+      "id": 5,
+      "question": "Comment déclare-t-on une fonction en Python ?",
+      "options": ["func ma_fonction():", "def ma_fonction():", "function ma_fonction():", "define ma_fonction():"],
+      "reponse_correcte": 1
+    },
+    {
+      "id": 6,
+      "question": "Quel type de données est mutable en Python ?",
+      "options": ["tuple", "str", "list", "frozenset"],
+      "reponse_correcte": 2
+    },
+    {
+      "id": 7,
+      "question": "Que renvoie l'expression [x*2 for x in range(3)] ?",
+      "options": ["[0,1,2]", "[0,2,4]", "[2,4,6]", "Erreur"],
+      "reponse_correcte": 1
+    },
+    {
+      "id": 8,
+      "question": "Quel module standard est recommandé pour manipuler les chemins de fichiers en Python moderne ?",
+      "options": ["os.path", "sys.path", "pathlib", "shutil"],
+      "reponse_correcte": 2
+    }
+  ]
+}
+
